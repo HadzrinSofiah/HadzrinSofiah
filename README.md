@@ -4,11 +4,11 @@ I am a Biotechnology graduate transitioning into Bioinformatics and Genomic Data
 
 🧬 Current Learning Path
 
-• Completed: Introduction to Evolutionary Biology: From Gene to Behaviour (Coursera) & Bioinformatics Methods I (Coursera) 
-• In Progress: Python for Everybody
+• Completed: Introduction to Evolutionary Biology: From Gene to Behaviour (Coursera) & Bioinformatics Methods I (Coursera)   
+• In Progress: Python for Everybody  
 • Skills & Tools: Sequence alignment (BLAST, PSI-BLAST). ORF identification, phylogenetic concepts, and Python (in progress)
 
 📌 Featured Projects
 
-• Sequence Homology & PSI-BLAST Analysis (Coming soon)
+• Sequence Homology & PSI-BLAST Analysis (Coming soon)  
 • Python Learning Log (Coming soon)
